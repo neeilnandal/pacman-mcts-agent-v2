@@ -1,5 +1,7 @@
 # Pac-Man-Capture-the-Flag-Agent-with-MCTS-Offense-and-Rule-Based-Defense
 
+Originally a Leiden University coursework team project. This version was rebuilt independently for GitHub.
+
 A Python Game AI agent for the Pac-Man Capture the Flag environment. The team combines an offensive Pacman agent with MCTS-inspired return-home planning and a defensive Ghost agent with rule-based invader chasing.
 
 ## Project Snapshot
